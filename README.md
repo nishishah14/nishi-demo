@@ -1,4 +1,4 @@
 # nishi-demo
 This is a first Git Repository.
 <br>
-Author - Nishi Shah
+Author - Nishi Shah (Software Developer)
